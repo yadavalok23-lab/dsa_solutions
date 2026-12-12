@@ -1,1 +1,9 @@
 # dsa_solutions
+
+"Hello everyone, here i am going to upload the solutions of dsa questions which was solved by me in my code language.
+   the platform i am using right now is leetcode my first preference .
+
+   # here you can get question number as well as solution form my repo :-
+      for your understanding (question no)[description (method)].
+  * (2652) [ SUM MULTIPLE ] / (simple loop).  
+      
