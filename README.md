@@ -7,5 +7,7 @@
       for your understanding (question no)[description (method)].
   * (2652) [ SUM MULTIPLE ] / (simple loop).
   * (202) [ HAPPY NUMBER] / (SIMPLE LOOP ).
-  * 
+  * (633) [ SUM OF SQUARE NUMBER ] / (loop) / (optimize form).
+  * (2798) [ NUMBER OF EMPLOYEE WHO MET THE TARGET ] /( LOOP ).
+  *  
       
