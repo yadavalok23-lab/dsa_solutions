@@ -5,5 +5,7 @@
 
    # here you can get question number as well as solution form my repo :-
       for your understanding (question no)[description (method)].
-  * (2652) [ SUM MULTIPLE ] / (simple loop).  
+  * (2652) [ SUM MULTIPLE ] / (simple loop).
+  * (202) [ HAPPY NUMBER] / (SIMPLE LOOP ).
+  * 
       
