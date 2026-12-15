@@ -10,4 +10,5 @@
   * (633) [ SUM OF SQUARE NUMBER ] / (loop) / (optimize form).
   * (2798) [ NUMBER OF EMPLOYEE WHO MET THE TARGET ] /( LOOP ).
   *  (2535) [ Difference Between Element Sum and Digit Sum of an Array] .
+  *  (66) [ one plus ];
       
