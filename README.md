@@ -10,5 +10,7 @@
   * (633) [ SUM OF SQUARE NUMBER ] / (loop) / (optimize form).
   * (2798) [ NUMBER OF EMPLOYEE WHO MET THE TARGET ] /( LOOP ).
   *  (2535) [ Difference Between Element Sum and Digit Sum of an Array] .
-  *  (66) [ one plus ];
+  *  (66) [ one plus ].
+  *  (2239) [ Find Closest Number to Zero ].
+  *  (41) [ First missing positive posititve]
       
