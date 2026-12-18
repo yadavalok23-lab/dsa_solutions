@@ -12,5 +12,9 @@
   *  (2535) [ Difference Between Element Sum and Digit Sum of an Array] .
   *  (66) [ one plus ].
   *  (2239) [ Find Closest Number to Zero ].
-  *  (41) [ First missing positive posititve]
+  *  (41) [ First missing positive posititve].
+  *  (2239) [ Find Closest Number to Zero ].
+  *  (268) [Missing number]{
+             . there are 7 techniques .
+  *  (1832) [ Check if the sentence is pangram].
       
