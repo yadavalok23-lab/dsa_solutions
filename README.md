@@ -17,4 +17,7 @@
   *  (268) [Missing number]{
              . there are 7 techniques .
   *  (1832) [ Check if the sentence is pangram].
+  *  (387) [ First Unique Character in a String ].
+
+
       
