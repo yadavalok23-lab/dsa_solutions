@@ -36,6 +36,9 @@ Hello everyone! 👋 Here I upload my solutions to Data Structures and Algorithm
 | 2974 | [Minimum Number Game](https://leetcode.com/problems/minimum-number-game/) | 🟢 | |
 | 3019 | [Number of Changing Keys](https://leetcode.com/problems/number-of-changing-keys/) | 🟢 | |
 | 169 | [Majority Element](https://leetcode.com/problems/majority-element/) | 🟢 | |
+| 1768 | [Merge Strings Alternately](https://leetcode.com/problems/merge-strings-alternately/) |🟢| |
+
+
 
 
 
