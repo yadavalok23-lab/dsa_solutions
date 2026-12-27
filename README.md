@@ -37,6 +37,9 @@ Hello everyone! 👋 Here I upload my solutions to Data Structures and Algorithm
 | 3019 | [Number of Changing Keys](https://leetcode.com/problems/number-of-changing-keys/) | 🟢 | |
 | 169 | [Majority Element](https://leetcode.com/problems/majority-element/) | 🟢 | |
 | 1768 | [Merge Strings Alternately](https://leetcode.com/problems/merge-strings-alternately/) |🟢| |
+| 2582 | [Pass the Pillow](https://leetcode.com/problems/pass-the-pillow/) | 🟢 ||
+
+
 
 
 
