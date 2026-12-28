@@ -38,6 +38,7 @@ Hello everyone! 👋 Here I upload my solutions to Data Structures and Algorithm
 | 169 | [Majority Element](https://leetcode.com/problems/majority-element/) | 🟢 | |
 | 1768 | [Merge Strings Alternately](https://leetcode.com/problems/merge-strings-alternately/) |🟢| |
 | 2582 | [Pass the Pillow](https://leetcode.com/problems/pass-the-pillow/) | 🟢 ||
+| 26 | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) |🟢||
 
 
 
