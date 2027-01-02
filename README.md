@@ -2,14 +2,7 @@
 
 Hello everyone! 👋 Here I upload my solutions to Data Structures and Algorithms questions, written in **YOUR LANGUAGE**. My main practice platform is **LeetCode**.
 
-## 🔥 My Coding Streak
 
-[![GitHub Streak](https://streak-stats.demolab.com/?user=yadavalok23-lab&theme=tokyonight)](https://git.io/streak-stats)
-
-![Total commits](https://img.shields.io/github/commit-activity/t/yadavalok23-lab/dsa_solutions?label=Total%20commits)
-![Monthly commits](https://img.shields.io/github/commit-activity/m/yadavalok23-lab/dsa_solutions?label=Commits%20per%20month)
-![Started](https://img.shields.io/github/created-at/yadavalok23-lab/dsa_solutions?label=Started)
-![Last commit](https://img.shields.io/github/last-commit/yadavalok23-lab/dsa_solutions?label=Last%20solved)
 
 ![Solved](https://img.shields.io/badge/Solved-15-blue)
 ![Easy](https://img.shields.io/badge/Easy-13-brightgreen)
